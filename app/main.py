@@ -20,3 +20,9 @@ def root():
 @app.get("/random")
 def random_methali():
     return random.choice(METHALI)
+
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
