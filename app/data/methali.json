@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "swahili": "Haraka haraka haina baraka.",
+    "english": "Hurry hurry has no blessing.",
+    "meaning": "Rushing a job usually leads to poor results."
+  },
+  {
+    "id": 2,
+    "swahili": "Pole pole ndio mwendo.",
+    "english": "Slowly, slowly is the way to travel.",
+    "meaning": "Steady progress gets you there."
+  },
+  {
+    "id": 3,
+    "swahili": "Kidole kimoja hakivunji chawa.",
+    "english": "One finger cannot crush a louse.",
+    "meaning": "Big tasks need cooperation."
+  },
+  {
+    "id": 4,
+    "swahili": "Subira huvuta heri.",
+    "english": "Patience pulls in goodness.",
+    "meaning": "Good things come to those who wait."
+  },
+  {
+    "id": 5,
+    "swahili": "Akiba haiozi.",
+    "english": "Savings do not rot.",
+    "meaning": "Saving for later is always wise."
+  },
+  {
+    "id": 6,
+    "swahili": "Mchagua jembe si mkulima.",
+    "english": "One who picks a hoe is not a farmer.",
+    "meaning": "A real worker doesn't blame their tools."
+  },
+  {
+    "id": 7,
+    "swahili": "Umoja ni nguvu, utengano ni udhaifu.",
+    "english": "Unity is strength, division is weakness.",
+    "meaning": "People achieve more together than apart."
+  },
+  {
+    "id": 8,
+    "swahili": "Fimbo ya mbali haiui nyoka.",
+    "english": "A distant stick does not kill a snake.",
+    "meaning": "Help that is far away can't solve a danger right in front of you."
+  }
+]
