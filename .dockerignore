@@ -1,0 +1,21 @@
+# Version control and local environments
+.git
+.gitignore
+.venv
+venv
+
+# Python caches
+**/__pycache__
+**/*.pyc
+.pytest_cache
+
+# Secrets
+.env
+
+# Not needed at runtime
+tests
+requirements-dev.txt
+Dockerfile
+.dockerignore
+compose.yaml
+README.md
